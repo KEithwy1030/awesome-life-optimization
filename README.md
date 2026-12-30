@@ -27,6 +27,7 @@ This repository collects focused tools to help you:
 ### 🧠 Cognitive & Physical Performance
 * **[The Sleep Calculator](https://thesleepcalculator.web.app)** - Optimise sleep cycles for maximum recovery without wearables.
 * **[CalorieHero](https://caloriehero.web.app)** - AI-guided nutrition tracking that focuses on habit formation.
+* **[HYROX Training Plan](https://hyrox-training-plan-sepia.vercel.app/)** - Free no-sign-up hybrid-race planner: 4/8/12-week HYROX blocks by level and training days, with a finish-time estimate from a recent 5 km time.
 * **[GlamIQ](https://glam-iq.web.app)** - AI personal styling for professional confidence and self-presentation.
 
 ### 🎨 Creativity & Assets
